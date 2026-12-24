@@ -306,7 +306,7 @@ make validate
 ### Questions?
 
 - **Issues**: Report bugs via [GitHub Issues](https://github.com/paiml/responsible-ai-dev/issues)
-- **Discussions**: Ask questions in [GitHub Discussions](https://github.com/paiml/responsible-ai-dev/discussions)
+- **Discussions**: Ask questions in [GitHub Issues](https://github.com/paiml/responsible-ai-dev/issues)
 
 ## 📋 Quality Standards
 
@@ -353,7 +353,7 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 ## 📞 Support
 
 - **Issues**: Report bugs via [GitHub Issues](https://github.com/paiml/responsible-ai-dev/issues)
-- **Discussions**: Join conversations in [GitHub Discussions](https://github.com/paiml/responsible-ai-dev/discussions)
+- **Discussions**: Join conversations in [GitHub Issues](https://github.com/paiml/responsible-ai-dev/issues)
 - **Documentation**: See individual tool READMEs for detailed usage
 
 ---
